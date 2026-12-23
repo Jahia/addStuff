@@ -1,797 +1,1088 @@
 {
-  "$schema": "http://cyclonedx.org/schema/bom-1.4.schema.json",
-  "bomFormat": "CycloneDX",
-  "specVersion": "1.4",
-  "version": 1,
-  "serialNumber": "urn:uuid:c9e17810-4110-4b83-925b-8c6da2ee1f22",
-  "metadata": {
-    "timestamp": "2026-11-07T20:26:56.956Z",
-    "tools": [
-      {
-        "name": "webpack",
-        "version": "5.112.2"
-      },
-      {
-        "vendor": "@cyclonedx",
-        "name": "webpack-plugin",
-        "version": "5.3.3",
-        "externalReferences": [
-          {
-            "url": "git+https://github.com/CycloneDX/cyclonedx-webpack-plugin.git",
-            "type": "vcs",
-            "comment": "as detected from PackageJson property \"repository.url\""
-          },
-          {
-            "url": "https://github.com/CycloneDX/cyclonedx-webpack-plugin#readme",
-            "type": "website",
-            "comment": "as detected from PackageJson property \"homepage\""
-          },
-          {
-            "url": "https://github.com/CycloneDX/cyclonedx-webpack-plugin/issues",
-            "type": "issue-tracker",
-            "comment": "as detected from PackageJson property \"bugs.url\""
-          }
-        ]
-      },
-      {
-        "vendor": "@cyclonedx",
-        "name": "cyclonedx-library",
-        "version": "10.0.0",
-        "externalReferences": [
-          {
-            "url": "git+https://github.com/CycloneDX/cyclonedx-javascript-library.git",
-            "type": "vcs",
-            "comment": "as detected from PackageJson property \"repository.url\""
-          },
-          {
-            "url": "https://github.com/CycloneDX/cyclonedx-javascript-library#readme",
-            "type": "website",
-            "comment": "as detected from PackageJson property \"homepage\""
-          },
-          {
-            "url": "https://github.com/CycloneDX/cyclonedx-javascript-library/issues",
-            "type": "issue-tracker",
-            "comment": "as detected from PackageJson property \"bugs.url\""
-          }
-        ]
-      }
-    ],
-    "component": {
-      "type": "library",
-      "name": "addstuff",
-      "group": "@jahia",
-      "version": "3.0.3-SNAPSHOT",
-      "bom-ref": "@jahia/addstuff@3.0.3-SNAPSHOT",
-      "author": "Philippe Vollenweider",
-      "description": "Injects custom HTML into Jahia pages without touching templates.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40jahia/addstuff@3.0.3-SNAPSHOT?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Fjahia%2FaddStuff.git",
-      "externalReferences": [
-        {
-          "url": "git+ssh://git@github.com/jahia/addStuff.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/jahia/addStuff#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/jahia/addStuff/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    }
-  },
-  "components": [
-    {
-      "type": "library",
-      "name": "state",
-      "group": "@codemirror",
-      "version": "6.7.6",
-      "bom-ref": "@codemirror/state@6.7.6",
-      "author": "Marijn Haverbeke",
-      "description": "Editor state data structures for the CodeMirror code editor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/state@6.7.6?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstate.git",
-      "externalReferences": [
-        {
-          "url": "git+https://code.haverbeke.berlin/codemirror/state.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "view",
-      "group": "@codemirror",
-      "version": "6.43.15",
-      "bom-ref": "@codemirror/view@6.43.15",
-      "author": "Marijn Haverbeke",
-      "description": "DOM view component for the CodeMirror code editor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/view@6.43.15?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fview.git",
-      "externalReferences": [
-        {
-          "url": "git+https://code.haverbeke.berlin/codemirror/view.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "commands",
-      "group": "@codemirror",
-      "version": "6.11.1",
-      "bom-ref": "@codemirror/commands@6.11.1",
-      "author": "Marijn Haverbeke",
-      "description": "Collection of editing commands for the CodeMirror code editor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/commands@6.11.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fcommands.git",
-      "externalReferences": [
-        {
-          "url": "git+https://code.haverbeke.berlin/codemirror/commands.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "language",
-      "group": "@codemirror",
-      "version": "6.13.1",
-      "bom-ref": "@codemirror/language@6.13.1",
-      "author": "Marijn Haverbeke",
-      "description": "Language support infrastructure for the CodeMirror code editor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/language@6.13.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flanguage.git",
-      "externalReferences": [
-        {
-          "url": "git+https://code.haverbeke.berlin/codemirror/language.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "lang-html",
-      "group": "@codemirror",
-      "version": "6.4.12",
-      "bom-ref": "@codemirror/lang-html@6.4.12",
-      "author": "Marijn Haverbeke",
-      "description": "HTML language support for the CodeMirror code editor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/lang-html@6.4.12?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flang-html.git",
-      "externalReferences": [
-        {
-          "url": "git+https://code.haverbeke.berlin/codemirror/lang-html.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "autocomplete",
-      "group": "@codemirror",
-      "version": "6.20.4",
-      "bom-ref": "@codemirror/autocomplete@6.20.4",
-      "author": "Marijn Haverbeke",
-      "description": "Autocompletion for the CodeMirror code editor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/autocomplete@6.20.4?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fautocomplete.git",
-      "externalReferences": [
-        {
-          "url": "git+https://code.haverbeke.berlin/codemirror/autocomplete.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "find-cluster-break",
-      "group": "@marijn",
-      "version": "1.0.2",
-      "bom-ref": "@marijn/find-cluster-break@1.0.2",
-      "author": "Marijn Haverbeke",
-      "description": "Find the position of grapheme cluster breaks in a string",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40marijn/find-cluster-break@1.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Ffind-cluster-break.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/marijnh/find-cluster-break.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/marijnh/find-cluster-break#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/marijnh/find-cluster-break/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "style-mod",
-      "version": "4.1.3",
-      "bom-ref": "style-mod@4.1.3",
-      "author": "Marijn Haverbeke",
-      "description": "A minimal CSS module shim",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/style-mod@4.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fstyle-mod.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/marijnh/style-mod.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/marijnh/style-mod#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/marijnh/style-mod/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "w3c-keyname",
-      "version": "2.2.8",
-      "bom-ref": "w3c-keyname@2.2.8",
-      "author": "Marijn Haverbeke",
-      "description": "Get a KeyboardEvent.key-style string from an event",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/w3c-keyname@2.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fw3c-keyname.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/marijnh/w3c-keyname.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/marijnh/w3c-keyname#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/marijnh/w3c-keyname/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "crelt",
-      "version": "1.0.6",
-      "bom-ref": "crelt@1.0.6",
-      "author": "Marijn Haverbeke",
-      "description": "Tiny DOM-element-creation utility",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/crelt@1.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fcrelt.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/marijnh/crelt.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/marijnh/crelt#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/marijnh/crelt/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "common",
-      "group": "@lezer",
-      "version": "1.5.2",
-      "bom-ref": "@lezer/common@1.5.2",
-      "author": "Marijn Haverbeke",
-      "description": "Syntax tree data structure and parser interfaces for the lezer parser",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/lezer-parser/common.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/common#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/common/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "highlight",
-      "group": "@lezer",
-      "version": "1.2.3",
-      "bom-ref": "@lezer/highlight@1.2.3",
-      "author": "Marijn Haverbeke",
-      "description": "Highlighting system for Lezer parse trees",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40lezer/highlight@1.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhighlight.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/lezer-parser/highlight.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/highlight#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/highlight/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "html",
-      "group": "@lezer",
-      "version": "1.3.13",
-      "bom-ref": "@lezer/html@1.3.13",
-      "author": "Marijn Haverbeke",
-      "description": "lezer-based HTML grammar",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40lezer/html@1.3.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhtml.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/lezer-parser/html.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/html#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/html/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "streamparser",
-      "group": "@codemirror",
-      "version": "6.0.0",
-      "bom-ref": "@codemirror/streamparser@6.0.0",
-      "author": "Marijn Haverbeke",
-      "description": "Types for CodeMirror-5-style stream parsers",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/streamparser@6.0.0?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstreamparser.git",
-      "externalReferences": [
-        {
-          "url": "git+https://code.haverbeke.berlin/codemirror/streamparser.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "lang-css",
-      "group": "@codemirror",
-      "version": "6.3.1",
-      "bom-ref": "@codemirror/lang-css@6.3.1",
-      "author": "Marijn Haverbeke",
-      "description": "CSS language support for the CodeMirror code editor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/lang-css@6.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-css.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/codemirror/lang-css.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/codemirror/lang-css#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/codemirror/lang-css/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "lang-javascript",
-      "group": "@codemirror",
-      "version": "6.2.5",
-      "bom-ref": "@codemirror/lang-javascript@6.2.5",
-      "author": "Marijn Haverbeke",
-      "description": "JavaScript language support for the CodeMirror code editor",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40codemirror/lang-javascript@6.2.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-javascript.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/codemirror/lang-javascript.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/codemirror/lang-javascript#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/codemirror/lang-javascript/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "lr",
-      "group": "@lezer",
-      "version": "1.4.10",
-      "bom-ref": "@lezer/lr@1.4.10",
-      "author": "Marijn Haverbeke",
-      "description": "Incremental parser",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40lezer/lr@1.4.10?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Flezer%2Flr.git",
-      "externalReferences": [
-        {
-          "url": "git+https://code.haverbeke.berlin/lezer/lr.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "css",
-      "group": "@lezer",
-      "version": "1.3.3",
-      "bom-ref": "@lezer/css@1.3.3",
-      "author": "Marijn Haverbeke",
-      "description": "lezer-based CSS grammar",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40lezer/css@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcss.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/lezer-parser/css.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/css#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/css/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "javascript",
-      "group": "@lezer",
-      "version": "1.5.4",
-      "bom-ref": "@lezer/javascript@1.5.4",
-      "author": "Marijn Haverbeke",
-      "description": "lezer-based JavaScript grammar",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40lezer/javascript@1.5.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fjavascript.git",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/lezer-parser/javascript.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/javascript#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/lezer-parser/javascript/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        }
-      ]
-    }
-  ],
-  "dependencies": [
-    {
-      "ref": "@jahia/addstuff@3.0.3-SNAPSHOT",
-      "dependsOn": [
-        "@codemirror/state@6.7.6",
-        "@codemirror/view@6.43.15",
-        "@codemirror/commands@6.11.1",
-        "@codemirror/language@6.13.1",
-        "@codemirror/lang-html@6.4.12",
-        "@codemirror/autocomplete@6.20.4"
-      ]
-    },
-    {
-      "ref": "@codemirror/state@6.7.6",
-      "dependsOn": [
-        "@marijn/find-cluster-break@1.0.2"
-      ]
-    },
-    {
-      "ref": "@codemirror/view@6.43.15",
-      "dependsOn": [
-        "@codemirror/state@6.7.6",
-        "style-mod@4.1.3",
-        "w3c-keyname@2.2.8",
-        "crelt@1.0.6"
-      ]
-    },
-    {
-      "ref": "@codemirror/commands@6.11.1",
-      "dependsOn": [
-        "@codemirror/state@6.7.6",
-        "@codemirror/view@6.43.15",
-        "@codemirror/language@6.13.1",
-        "@lezer/common@1.5.2"
-      ]
-    },
-    {
-      "ref": "@codemirror/language@6.13.1",
-      "dependsOn": [
-        "@lezer/common@1.5.2",
-        "@codemirror/state@6.7.6",
-        "@codemirror/view@6.43.15",
-        "@lezer/highlight@1.2.3",
-        "style-mod@4.1.3",
-        "@codemirror/streamparser@6.0.0"
-      ]
-    },
-    {
-      "ref": "@codemirror/lang-html@6.4.12",
-      "dependsOn": [
-        "@lezer/html@1.3.13",
-        "@codemirror/lang-css@6.3.1",
-        "@codemirror/lang-javascript@6.2.5",
-        "@codemirror/view@6.43.15",
-        "@codemirror/state@6.7.6",
-        "@codemirror/language@6.13.1"
-      ]
-    },
-    {
-      "ref": "@codemirror/autocomplete@6.20.4",
-      "dependsOn": [
-        "@codemirror/state@6.7.6",
-        "@codemirror/view@6.43.15",
-        "@codemirror/language@6.13.1"
-      ]
-    },
-    {
-      "ref": "@marijn/find-cluster-break@1.0.2"
-    },
-    {
-      "ref": "style-mod@4.1.3"
-    },
-    {
-      "ref": "w3c-keyname@2.2.8"
-    },
-    {
-      "ref": "crelt@1.0.6"
-    },
-    {
-      "ref": "@lezer/common@1.5.2"
-    },
-    {
-      "ref": "@lezer/highlight@1.2.3",
-      "dependsOn": [
-        "@lezer/common@1.5.2"
-      ]
-    },
-    {
-      "ref": "@lezer/html@1.3.13",
-      "dependsOn": [
-        "@lezer/lr@1.4.10",
-        "@lezer/highlight@1.2.3",
-        "@lezer/common@1.5.2"
-      ]
-    },
-    {
-      "ref": "@codemirror/streamparser@6.0.0"
-    },
-    {
-      "ref": "@codemirror/lang-css@6.3.1",
-      "dependsOn": [
-        "@lezer/css@1.3.3",
-        "@codemirror/language@6.13.1",
-        "@lezer/common@1.5.2"
-      ]
-    },
-    {
-      "ref": "@codemirror/lang-javascript@6.2.5",
-      "dependsOn": [
-        "@lezer/javascript@1.5.4",
-        "@codemirror/language@6.13.1",
-        "@codemirror/state@6.7.6",
-        "@codemirror/view@6.43.15",
-        "@codemirror/autocomplete@6.20.4",
-        "@lezer/common@1.5.2"
-      ]
-    },
-    {
-      "ref": "@lezer/lr@1.4.10",
-      "dependsOn": [
-        "@lezer/common@1.5.2"
-      ]
-    },
-    {
-      "ref": "@lezer/css@1.3.3",
-      "dependsOn": [
-        "@lezer/lr@1.4.10",
-        "@lezer/highlight@1.2.3"
-      ]
-    },
-    {
-      "ref": "@lezer/javascript@1.5.4",
-      "dependsOn": [
-        "@lezer/lr@1.4.10",
-        "@lezer/highlight@1.2.3"
-      ]
-    }
-  ]
+	"$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+	"bomFormat": "CycloneDX",
+	"specVersion": "1.6",
+	"version": 1,
+	"metadata": {
+		"timestamp": "2026-12-23T18:52:55.930Z",
+		"lifecycles": [
+			{
+				"phase": "build"
+			}
+		],
+		"tools": {
+			"components": [
+				{
+					"type": "application",
+					"name": "rolldown",
+					"version": "1.5.1",
+					"description": "Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API.",
+					"licenses": [
+						{
+							"license": {
+								"id": "MIT"
+							}
+						}
+					],
+					"externalReferences": [
+						{
+							"url": "https://github.com/rolldown/rolldown/issues",
+							"type": "issue-tracker",
+							"comment": "as detected from PackageJson property \"bugs.url\""
+						},
+						{
+							"url": "git+https://github.com/rolldown/rolldown.git#packages/rolldown",
+							"type": "vcs",
+							"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+						},
+						{
+							"url": "https://rolldown.rs/",
+							"type": "website",
+							"comment": "as detected from PackageJson property \"homepage\""
+						}
+					],
+					"properties": [
+						{
+							"name": "cdx:npm:package:constraint:engine:node",
+							"value": "^20.19.0 || >=22.12.0"
+						}
+					]
+				},
+				{
+					"type": "library",
+					"name": "rollup-plugin-sbom",
+					"version": "5.0.4",
+					"author": "Jan Biasi",
+					"description": "A rollup, rolldown and vite plugin to generate SBOMs for your application",
+					"licenses": [
+						{
+							"license": {
+								"id": "MIT"
+							}
+						}
+					],
+					"externalReferences": [
+						{
+							"url": "https://github.com/janbiasi/rollup-plugin-sbom/issues",
+							"type": "issue-tracker",
+							"comment": "as detected from PackageJson property \"bugs.url\""
+						},
+						{
+							"url": "git+https://github.com/janbiasi/rollup-plugin-sbom.git",
+							"type": "vcs",
+							"comment": "as detected from PackageJson property \"repository.url\""
+						},
+						{
+							"url": "https://github.com/janbiasi/rollup-plugin-sbom#readme",
+							"type": "website",
+							"comment": "as detected from PackageJson property \"homepage\""
+						}
+					],
+					"properties": [
+						{
+							"name": "cdx:npm:package:constraint:engine:node",
+							"value": ">=22.9.0"
+						}
+					]
+				},
+				{
+					"type": "application",
+					"name": "vite",
+					"version": "8.4.5",
+					"author": "Evan You",
+					"description": "Native-ESM powered web dev build tool",
+					"licenses": [
+						{
+							"license": {
+								"id": "MIT"
+							}
+						}
+					],
+					"externalReferences": [
+						{
+							"url": "https://github.com/vitejs/vite/issues",
+							"type": "issue-tracker",
+							"comment": "as detected from PackageJson property \"bugs.url\""
+						},
+						{
+							"url": "git+https://github.com/vitejs/vite.git#packages/vite",
+							"type": "vcs",
+							"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+						},
+						{
+							"url": "https://vite.dev",
+							"type": "website",
+							"comment": "as detected from PackageJson property \"homepage\""
+						}
+					],
+					"properties": [
+						{
+							"name": "cdx:npm:package:constraint:engine:node",
+							"value": "^20.19.0 || >=22.12.0"
+						}
+					]
+				}
+			]
+		},
+		"component": {
+			"type": "library",
+			"name": "addstuff",
+			"group": "@jahia",
+			"version": "3.0.3-SNAPSHOT",
+			"bom-ref": "pkg:npm/%40jahia/addstuff@3.0.3-SNAPSHOT?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Fjahia%2FaddStuff.git",
+			"author": "Philippe Vollenweider",
+			"description": "Injects custom HTML into Jahia pages without touching templates.",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40jahia/addstuff@3.0.3-SNAPSHOT?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Fjahia%2FaddStuff.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/jahia/addStuff/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+ssh://git@github.com/jahia/addStuff.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/jahia/addStuff#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		}
+	},
+	"components": [
+		{
+			"type": "library",
+			"name": "autocomplete",
+			"group": "@codemirror",
+			"version": "6.20.4",
+			"bom-ref": "pkg:npm/%40codemirror/autocomplete@6.20.4?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fautocomplete.git",
+			"author": "Marijn Haverbeke",
+			"description": "Autocompletion for the CodeMirror code editor",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/autocomplete@6.20.4?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fautocomplete.git",
+			"externalReferences": [
+				{
+					"url": "git+https://code.haverbeke.berlin/codemirror/autocomplete.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "commands",
+			"group": "@codemirror",
+			"version": "6.11.1",
+			"bom-ref": "pkg:npm/%40codemirror/commands@6.11.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fcommands.git",
+			"author": "Marijn Haverbeke",
+			"description": "Collection of editing commands for the CodeMirror code editor",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/commands@6.11.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fcommands.git",
+			"externalReferences": [
+				{
+					"url": "git+https://code.haverbeke.berlin/codemirror/commands.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "lang-css",
+			"group": "@codemirror",
+			"version": "6.3.1",
+			"bom-ref": "pkg:npm/%40codemirror/lang-css@6.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-css.git",
+			"author": "Marijn Haverbeke",
+			"description": "CSS language support for the CodeMirror code editor",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/lang-css@6.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-css.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/codemirror/lang-css/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/codemirror/lang-css.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/codemirror/lang-css#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "lang-html",
+			"group": "@codemirror",
+			"version": "6.4.12",
+			"bom-ref": "pkg:npm/%40codemirror/lang-html@6.4.12?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flang-html.git",
+			"author": "Marijn Haverbeke",
+			"description": "HTML language support for the CodeMirror code editor",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/lang-html@6.4.12?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flang-html.git",
+			"externalReferences": [
+				{
+					"url": "git+https://code.haverbeke.berlin/codemirror/lang-html.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "lang-javascript",
+			"group": "@codemirror",
+			"version": "6.2.5",
+			"bom-ref": "pkg:npm/%40codemirror/lang-javascript@6.2.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-javascript.git",
+			"author": "Marijn Haverbeke",
+			"description": "JavaScript language support for the CodeMirror code editor",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/lang-javascript@6.2.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-javascript.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/codemirror/lang-javascript/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/codemirror/lang-javascript.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/codemirror/lang-javascript#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "language",
+			"group": "@codemirror",
+			"version": "6.13.1",
+			"bom-ref": "pkg:npm/%40codemirror/language@6.13.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flanguage.git",
+			"author": "Marijn Haverbeke",
+			"description": "Language support infrastructure for the CodeMirror code editor",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/language@6.13.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flanguage.git",
+			"externalReferences": [
+				{
+					"url": "git+https://code.haverbeke.berlin/codemirror/language.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "state",
+			"group": "@codemirror",
+			"version": "6.7.6",
+			"bom-ref": "pkg:npm/%40codemirror/state@6.7.6?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstate.git",
+			"author": "Marijn Haverbeke",
+			"description": "Editor state data structures for the CodeMirror code editor",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/state@6.7.6?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstate.git",
+			"externalReferences": [
+				{
+					"url": "git+https://code.haverbeke.berlin/codemirror/state.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "streamparser",
+			"group": "@codemirror",
+			"version": "6.0.0",
+			"bom-ref": "pkg:npm/%40codemirror/streamparser@6.0.0?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstreamparser.git",
+			"author": "Marijn Haverbeke",
+			"description": "Types for CodeMirror-5-style stream parsers",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/streamparser@6.0.0?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstreamparser.git",
+			"externalReferences": [
+				{
+					"url": "git+https://code.haverbeke.berlin/codemirror/streamparser.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "view",
+			"group": "@codemirror",
+			"version": "6.43.15",
+			"bom-ref": "pkg:npm/%40codemirror/view@6.43.15?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fview.git",
+			"author": "Marijn Haverbeke",
+			"description": "DOM view component for the CodeMirror code editor",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40codemirror/view@6.43.15?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fview.git",
+			"externalReferences": [
+				{
+					"url": "git+https://code.haverbeke.berlin/codemirror/view.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "moonstone",
+			"group": "@jahia",
+			"version": "2.21.1",
+			"bom-ref": "pkg:npm/%40jahia/moonstone@2.21.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJahia%2Fmoonstone.git",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40jahia/moonstone@2.21.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJahia%2Fmoonstone.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/Jahia/moonstone/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/Jahia/moonstone.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/Jahia/moonstone#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "vite-federation-plugin",
+			"group": "@jahia",
+			"version": "0.2.1",
+			"bom-ref": "pkg:npm/%40jahia/vite-federation-plugin@0.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJahia%2Fjavascript-components.git%23packages%2Fvite-federation-plugin",
+			"purl": "pkg:npm/%40jahia/vite-federation-plugin@0.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJahia%2Fjavascript-components.git%23packages%2Fvite-federation-plugin",
+			"externalReferences": [
+				{
+					"url": "https://github.com/Jahia/javascript-components/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/Jahia/javascript-components.git#packages/vite-federation-plugin",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+				},
+				{
+					"url": "https://github.com/Jahia/javascript-components#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "common",
+			"group": "@lezer",
+			"version": "1.5.2",
+			"bom-ref": "pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git",
+			"author": "Marijn Haverbeke",
+			"description": "Syntax tree data structure and parser interfaces for the lezer parser",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/lezer-parser/common/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/lezer-parser/common.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/lezer-parser/common#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "css",
+			"group": "@lezer",
+			"version": "1.3.3",
+			"bom-ref": "pkg:npm/%40lezer/css@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcss.git",
+			"author": "Marijn Haverbeke",
+			"description": "lezer-based CSS grammar",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40lezer/css@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcss.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/lezer-parser/css/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/lezer-parser/css.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/lezer-parser/css#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "highlight",
+			"group": "@lezer",
+			"version": "1.2.3",
+			"bom-ref": "pkg:npm/%40lezer/highlight@1.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhighlight.git",
+			"author": "Marijn Haverbeke",
+			"description": "Highlighting system for Lezer parse trees",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40lezer/highlight@1.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhighlight.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/lezer-parser/highlight/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/lezer-parser/highlight.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/lezer-parser/highlight#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "html",
+			"group": "@lezer",
+			"version": "1.3.13",
+			"bom-ref": "pkg:npm/%40lezer/html@1.3.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhtml.git",
+			"author": "Marijn Haverbeke",
+			"description": "lezer-based HTML grammar",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40lezer/html@1.3.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhtml.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/lezer-parser/html/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/lezer-parser/html.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/lezer-parser/html#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "javascript",
+			"group": "@lezer",
+			"version": "1.5.4",
+			"bom-ref": "pkg:npm/%40lezer/javascript@1.5.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fjavascript.git",
+			"author": "Marijn Haverbeke",
+			"description": "lezer-based JavaScript grammar",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40lezer/javascript@1.5.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fjavascript.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/lezer-parser/javascript/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/lezer-parser/javascript.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/lezer-parser/javascript#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "lr",
+			"group": "@lezer",
+			"version": "1.4.10",
+			"bom-ref": "pkg:npm/%40lezer/lr@1.4.10?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Flezer%2Flr.git",
+			"author": "Marijn Haverbeke",
+			"description": "Incremental parser",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40lezer/lr@1.4.10?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Flezer%2Flr.git",
+			"externalReferences": [
+				{
+					"url": "git+https://code.haverbeke.berlin/lezer/lr.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "find-cluster-break",
+			"group": "@marijn",
+			"version": "1.0.2",
+			"bom-ref": "pkg:npm/%40marijn/find-cluster-break@1.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Ffind-cluster-break.git",
+			"author": "Marijn Haverbeke",
+			"description": "Find the position of grapheme cluster breaks in a string",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40marijn/find-cluster-break@1.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Ffind-cluster-break.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/marijnh/find-cluster-break/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/marijnh/find-cluster-break.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/marijnh/find-cluster-break#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "error-codes",
+			"group": "@module-federation",
+			"version": "2.9.7",
+			"bom-ref": "pkg:npm/%40module-federation/error-codes@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Ferror-codes",
+			"author": "zhanghang",
+			"description": "Module Federation Error Codes",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40module-federation/error-codes@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Ferror-codes",
+			"externalReferences": [
+				{
+					"url": "https://github.com/module-federation/core/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/module-federation/core.git#packages/error-codes",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+				},
+				{
+					"url": "https://github.com/module-federation/core#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "runtime-core",
+			"group": "@module-federation",
+			"version": "2.9.7",
+			"bom-ref": "pkg:npm/%40module-federation/runtime-core@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fruntime-core",
+			"author": "zhouxiao",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40module-federation/runtime-core@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fruntime-core",
+			"externalReferences": [
+				{
+					"url": "https://github.com/module-federation/core/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/module-federation/core.git#packages/runtime-core",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+				},
+				{
+					"url": "https://github.com/module-federation/core#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "runtime",
+			"group": "@module-federation",
+			"version": "2.9.7",
+			"bom-ref": "pkg:npm/%40module-federation/runtime@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fruntime",
+			"author": "zhouxiao",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40module-federation/runtime@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fruntime",
+			"externalReferences": [
+				{
+					"url": "https://github.com/module-federation/core/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/module-federation/core.git#packages/runtime",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+				},
+				{
+					"url": "https://github.com/module-federation/core#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "sdk",
+			"group": "@module-federation",
+			"version": "2.9.7",
+			"bom-ref": "pkg:npm/%40module-federation/sdk@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fsdk",
+			"author": "zhanghang",
+			"description": "A sdk for support module federation",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/%40module-federation/sdk@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fsdk",
+			"externalReferences": [
+				{
+					"url": "https://github.com/module-federation/core/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/module-federation/core.git#packages/sdk",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+				},
+				{
+					"url": "https://github.com/module-federation/core#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "crelt",
+			"version": "1.0.6",
+			"bom-ref": "pkg:npm/crelt@1.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fcrelt.git",
+			"author": "Marijn Haverbeke",
+			"description": "Tiny DOM-element-creation utility",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/crelt@1.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fcrelt.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/marijnh/crelt/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/marijnh/crelt.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/marijnh/crelt#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "style-mod",
+			"version": "4.1.3",
+			"bom-ref": "pkg:npm/style-mod@4.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fstyle-mod.git",
+			"author": "Marijn Haverbeke",
+			"description": "A minimal CSS module shim",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/style-mod@4.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fstyle-mod.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/marijnh/style-mod/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/marijnh/style-mod.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/marijnh/style-mod#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		},
+		{
+			"type": "library",
+			"name": "w3c-keyname",
+			"version": "2.2.8",
+			"bom-ref": "pkg:npm/w3c-keyname@2.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fw3c-keyname.git",
+			"author": "Marijn Haverbeke",
+			"description": "Get a KeyboardEvent.key-style string from an event",
+			"licenses": [
+				{
+					"license": {
+						"id": "MIT",
+						"acknowledgement": "declared"
+					}
+				}
+			],
+			"purl": "pkg:npm/w3c-keyname@2.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fw3c-keyname.git",
+			"externalReferences": [
+				{
+					"url": "https://github.com/marijnh/w3c-keyname/issues",
+					"type": "issue-tracker",
+					"comment": "as detected from PackageJson property \"bugs.url\""
+				},
+				{
+					"url": "git+https://github.com/marijnh/w3c-keyname.git",
+					"type": "vcs",
+					"comment": "as detected from PackageJson property \"repository.url\""
+				},
+				{
+					"url": "https://github.com/marijnh/w3c-keyname#readme",
+					"type": "website",
+					"comment": "as detected from PackageJson property \"homepage\""
+				}
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"ref": "pkg:npm/%40codemirror/autocomplete@6.20.4?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fautocomplete.git"
+		},
+		{
+			"ref": "pkg:npm/%40codemirror/commands@6.11.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fcommands.git",
+			"dependsOn": [
+				"pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40codemirror/lang-css@6.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-css.git",
+			"dependsOn": [
+				"pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git",
+				"pkg:npm/%40lezer/css@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcss.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40codemirror/lang-html@6.4.12?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flang-html.git",
+			"dependsOn": [
+				"pkg:npm/%40codemirror/lang-css@6.3.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-css.git",
+				"pkg:npm/%40codemirror/lang-javascript@6.2.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-javascript.git",
+				"pkg:npm/%40lezer/html@1.3.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhtml.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40codemirror/lang-javascript@6.2.5?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fcodemirror%2Flang-javascript.git",
+			"dependsOn": [
+				"pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git",
+				"pkg:npm/%40lezer/javascript@1.5.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fjavascript.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40codemirror/language@6.13.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flanguage.git",
+			"dependsOn": [
+				"pkg:npm/%40codemirror/streamparser@6.0.0?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstreamparser.git",
+				"pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git",
+				"pkg:npm/%40lezer/highlight@1.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhighlight.git",
+				"pkg:npm/style-mod@4.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fstyle-mod.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40codemirror/state@6.7.6?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstate.git",
+			"dependsOn": [
+				"pkg:npm/%40marijn/find-cluster-break@1.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Ffind-cluster-break.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40codemirror/streamparser@6.0.0?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstreamparser.git"
+		},
+		{
+			"ref": "pkg:npm/%40codemirror/view@6.43.15?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fview.git",
+			"dependsOn": [
+				"pkg:npm/crelt@1.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fcrelt.git",
+				"pkg:npm/style-mod@4.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fstyle-mod.git",
+				"pkg:npm/w3c-keyname@2.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fw3c-keyname.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40jahia/addstuff@3.0.3-SNAPSHOT?vcs_url=git%2Bssh%3A%2F%2Fgit%40github.com%2Fjahia%2FaddStuff.git",
+			"dependsOn": [
+				"pkg:npm/%40codemirror/autocomplete@6.20.4?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fautocomplete.git",
+				"pkg:npm/%40codemirror/commands@6.11.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fcommands.git",
+				"pkg:npm/%40codemirror/lang-html@6.4.12?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flang-html.git",
+				"pkg:npm/%40codemirror/language@6.13.1?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Flanguage.git",
+				"pkg:npm/%40codemirror/state@6.7.6?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fstate.git",
+				"pkg:npm/%40codemirror/view@6.43.15?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Fcodemirror%2Fview.git",
+				"pkg:npm/%40jahia/moonstone@2.21.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJahia%2Fmoonstone.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40jahia/moonstone@2.21.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJahia%2Fmoonstone.git"
+		},
+		{
+			"ref": "pkg:npm/%40jahia/vite-federation-plugin@0.2.1?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FJahia%2Fjavascript-components.git%23packages%2Fvite-federation-plugin"
+		},
+		{
+			"ref": "pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git"
+		},
+		{
+			"ref": "pkg:npm/%40lezer/css@1.3.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcss.git",
+			"dependsOn": [
+				"pkg:npm/%40lezer/highlight@1.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhighlight.git",
+				"pkg:npm/%40lezer/lr@1.4.10?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Flezer%2Flr.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40lezer/highlight@1.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhighlight.git",
+			"dependsOn": [
+				"pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40lezer/html@1.3.13?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhtml.git",
+			"dependsOn": [
+				"pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git",
+				"pkg:npm/%40lezer/highlight@1.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhighlight.git",
+				"pkg:npm/%40lezer/lr@1.4.10?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Flezer%2Flr.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40lezer/javascript@1.5.4?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fjavascript.git",
+			"dependsOn": [
+				"pkg:npm/%40lezer/highlight@1.2.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fhighlight.git",
+				"pkg:npm/%40lezer/lr@1.4.10?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Flezer%2Flr.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40lezer/lr@1.4.10?vcs_url=git%2Bhttps%3A%2F%2Fcode.haverbeke.berlin%2Flezer%2Flr.git",
+			"dependsOn": [
+				"pkg:npm/%40lezer/common@1.5.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Flezer-parser%2Fcommon.git"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40marijn/find-cluster-break@1.0.2?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Ffind-cluster-break.git"
+		},
+		{
+			"ref": "pkg:npm/%40module-federation/error-codes@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Ferror-codes"
+		},
+		{
+			"ref": "pkg:npm/%40module-federation/runtime-core@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fruntime-core",
+			"dependsOn": [
+				"pkg:npm/%40module-federation/error-codes@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Ferror-codes",
+				"pkg:npm/%40module-federation/sdk@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fsdk"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40module-federation/runtime@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fruntime",
+			"dependsOn": [
+				"pkg:npm/%40module-federation/error-codes@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Ferror-codes",
+				"pkg:npm/%40module-federation/runtime-core@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fruntime-core"
+			]
+		},
+		{
+			"ref": "pkg:npm/%40module-federation/sdk@2.9.7?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmodule-federation%2Fcore.git%23packages%2Fsdk"
+		},
+		{
+			"ref": "pkg:npm/crelt@1.0.6?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fcrelt.git"
+		},
+		{
+			"ref": "pkg:npm/style-mod@4.1.3?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fstyle-mod.git"
+		},
+		{
+			"ref": "pkg:npm/w3c-keyname@2.2.8?vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2Fmarijnh%2Fw3c-keyname.git"
+		}
+	]
 }
