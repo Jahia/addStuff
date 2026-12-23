@@ -12,3 +12,6 @@ node_modules/
 !.yarn/sdks
 !.yarn/versions
 target/
+
+# Module Federation build cache
+.__*

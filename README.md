@@ -3,7 +3,7 @@
 > Inject custom HTML into any Jahia page — without touching a single template.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Jahia 8.2+](https://img.shields.io/badge/Jahia-8.2%2B-blue.svg)](https://www.jahia.com)
+[![Jahia 8.2.2+](https://img.shields.io/badge/Jahia-8.2.2%2B-blue.svg)](https://www.jahia.com)
 [![Version](https://img.shields.io/badge/version-3.0.4-green.svg)](https://github.com/jahia/addStuff/releases/tag/addstuff-3.0.4)
 
 AddStuff is a Jahia module that lets you insert arbitrary HTML (scripts, stylesheets, tracking pixels, consent banners, …) at four precise locations in every rendered page. It works as a render filter: no template change, no redeployment, no developer required.
@@ -115,7 +115,7 @@ Fill in the relevant fields and click **Save**. Changes apply **immediately** in
 
 ### Requirements & installation
 
-- **Jahia 8.2** or higher
+- **Jahia 8.2.2** or higher, with **app-shell 4.1** or higher
 
 Install the module from the Jahia Store by following the [module installation tutorial](https://academy.jahia.com/training-kb/tutorials/administrators/installing-a-module).
 
