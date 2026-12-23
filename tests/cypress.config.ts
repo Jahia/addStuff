@@ -17,6 +17,8 @@ export default defineConfig({
             return require('./cypress/plugins/index.js')(on, config)
         },
         excludeSpecPattern: '*.ignore.ts',
+        // A cold visit of /jahia/administration waits until app-shell has loaded every UI extension, which can take longer than the 4 s default.
+        defaultCommandTimeout: 15000,
         baseUrl: 'http://localhost:8080'
     },
     env: {}
