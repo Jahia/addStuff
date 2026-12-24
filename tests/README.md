@@ -28,7 +28,7 @@ page level, and that the React/Moonstone settings panel works end-to-end.
 | Node.js | **18.x** | 20.x recommended |
 | Yarn | 1.22.x | Classic (v1) |
 | Docker | any recent | Only needed for the Docker workflow |
-| Jahia | **8.2.3.0** EE | License required — see below |
+| Jahia | **8.2.3.11** EE | License required — see below |
 
 ---
 
@@ -65,7 +65,7 @@ Edit `.env` and set at minimum:
 
 ```bash
 JAHIA_LICENSE=<base64-encoded license>   # required
-JAHIA_IMAGE=ghcr.io/jahia/jahia-ee-dev:8.2.3.0  # or your target version
+JAHIA_IMAGE=ghcr.io/jahia/jahia-ee-dev:8.2.3.11  # or your target version
 SUPER_USER_PASSWORD=root1234
 ```
 
@@ -144,8 +144,8 @@ cd .. && mvn clean install && cd tests
 | `JAHIA_URL` | `http://localhost:8080` | Base URL of the Jahia instance |
 | `SUPER_USER_PASSWORD` | `root1234` | Password for the `root` superuser |
 | `MODULE_ID` | `addstuff` | Module identifier used by provisioning |
-| `JAHIA_IMAGE` | `ghcr.io/jahia/jahia-ee-dev:8.2.3.0` | Docker image to pull |
-| `JAHIA_VERSION` | `8.2.3.0` | Jahia version (informational) |
+| `JAHIA_IMAGE` | `ghcr.io/jahia/jahia-ee-dev:8.2.3.11` | Docker image to pull |
+| `JAHIA_VERSION` | `8.2.3.11` | Jahia version (informational) |
 | `JAHIA_LICENSE` | _(none)_ | Base64-encoded Jahia EE license |
 
 ---
