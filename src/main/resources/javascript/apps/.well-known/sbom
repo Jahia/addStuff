@@ -1,129 +1,75 @@
 {
-	"$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+	"$schema": "http://cyclonedx.org/schema/bom-1.4.schema.json",
 	"bomFormat": "CycloneDX",
-	"specVersion": "1.6",
+	"specVersion": "1.4",
 	"version": 1,
 	"metadata": {
-		"timestamp": "2026-12-23T18:52:55.930Z",
-		"lifecycles": [
+		"timestamp": "2026-12-24T17:28:42.961Z",
+		"tools": [
 			{
-				"phase": "build"
+				"name": "rolldown",
+				"version": "1.5.1",
+				"externalReferences": [
+					{
+						"url": "https://github.com/rolldown/rolldown/issues",
+						"type": "issue-tracker",
+						"comment": "as detected from PackageJson property \"bugs.url\""
+					},
+					{
+						"url": "git+https://github.com/rolldown/rolldown.git#packages/rolldown",
+						"type": "vcs",
+						"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+					},
+					{
+						"url": "https://rolldown.rs/",
+						"type": "website",
+						"comment": "as detected from PackageJson property \"homepage\""
+					}
+				]
+			},
+			{
+				"name": "rollup-plugin-sbom",
+				"version": "5.0.4",
+				"externalReferences": [
+					{
+						"url": "https://github.com/janbiasi/rollup-plugin-sbom/issues",
+						"type": "issue-tracker",
+						"comment": "as detected from PackageJson property \"bugs.url\""
+					},
+					{
+						"url": "git+https://github.com/janbiasi/rollup-plugin-sbom.git",
+						"type": "vcs",
+						"comment": "as detected from PackageJson property \"repository.url\""
+					},
+					{
+						"url": "https://github.com/janbiasi/rollup-plugin-sbom#readme",
+						"type": "website",
+						"comment": "as detected from PackageJson property \"homepage\""
+					}
+				]
+			},
+			{
+				"name": "vite",
+				"version": "8.4.5",
+				"externalReferences": [
+					{
+						"url": "https://github.com/vitejs/vite/issues",
+						"type": "issue-tracker",
+						"comment": "as detected from PackageJson property \"bugs.url\""
+					},
+					{
+						"url": "git+https://github.com/vitejs/vite.git#packages/vite",
+						"type": "vcs",
+						"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+					},
+					{
+						"url": "https://vite.dev",
+						"type": "website",
+						"comment": "as detected from PackageJson property \"homepage\""
+					}
+				]
 			}
 		],
-		"tools": {
-			"components": [
-				{
-					"type": "application",
-					"name": "rolldown",
-					"version": "1.5.1",
-					"description": "Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API.",
-					"licenses": [
-						{
-							"license": {
-								"id": "MIT"
-							}
-						}
-					],
-					"externalReferences": [
-						{
-							"url": "https://github.com/rolldown/rolldown/issues",
-							"type": "issue-tracker",
-							"comment": "as detected from PackageJson property \"bugs.url\""
-						},
-						{
-							"url": "git+https://github.com/rolldown/rolldown.git#packages/rolldown",
-							"type": "vcs",
-							"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-						},
-						{
-							"url": "https://rolldown.rs/",
-							"type": "website",
-							"comment": "as detected from PackageJson property \"homepage\""
-						}
-					],
-					"properties": [
-						{
-							"name": "cdx:npm:package:constraint:engine:node",
-							"value": "^20.19.0 || >=22.12.0"
-						}
-					]
-				},
-				{
-					"type": "library",
-					"name": "rollup-plugin-sbom",
-					"version": "5.0.4",
-					"author": "Jan Biasi",
-					"description": "A rollup, rolldown and vite plugin to generate SBOMs for your application",
-					"licenses": [
-						{
-							"license": {
-								"id": "MIT"
-							}
-						}
-					],
-					"externalReferences": [
-						{
-							"url": "https://github.com/janbiasi/rollup-plugin-sbom/issues",
-							"type": "issue-tracker",
-							"comment": "as detected from PackageJson property \"bugs.url\""
-						},
-						{
-							"url": "git+https://github.com/janbiasi/rollup-plugin-sbom.git",
-							"type": "vcs",
-							"comment": "as detected from PackageJson property \"repository.url\""
-						},
-						{
-							"url": "https://github.com/janbiasi/rollup-plugin-sbom#readme",
-							"type": "website",
-							"comment": "as detected from PackageJson property \"homepage\""
-						}
-					],
-					"properties": [
-						{
-							"name": "cdx:npm:package:constraint:engine:node",
-							"value": ">=22.9.0"
-						}
-					]
-				},
-				{
-					"type": "application",
-					"name": "vite",
-					"version": "8.4.5",
-					"author": "Evan You",
-					"description": "Native-ESM powered web dev build tool",
-					"licenses": [
-						{
-							"license": {
-								"id": "MIT"
-							}
-						}
-					],
-					"externalReferences": [
-						{
-							"url": "https://github.com/vitejs/vite/issues",
-							"type": "issue-tracker",
-							"comment": "as detected from PackageJson property \"bugs.url\""
-						},
-						{
-							"url": "git+https://github.com/vitejs/vite.git#packages/vite",
-							"type": "vcs",
-							"comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-						},
-						{
-							"url": "https://vite.dev",
-							"type": "website",
-							"comment": "as detected from PackageJson property \"homepage\""
-						}
-					],
-					"properties": [
-						{
-							"name": "cdx:npm:package:constraint:engine:node",
-							"value": "^20.19.0 || >=22.12.0"
-						}
-					]
-				}
-			]
-		},
 		"component": {
 			"type": "library",
 			"name": "addstuff",
@@ -171,8 +117,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -196,8 +141,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -221,8 +165,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -256,8 +199,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -281,8 +223,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -316,8 +257,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -341,8 +281,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -366,8 +305,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -391,8 +329,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -414,8 +351,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -474,8 +410,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -509,8 +444,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -544,8 +478,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -579,8 +512,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -614,8 +546,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -649,8 +580,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -674,8 +604,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -709,8 +638,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -743,8 +671,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -777,8 +704,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -812,8 +738,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -846,8 +771,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -880,8 +804,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
@@ -914,8 +837,7 @@
 			"licenses": [
 				{
 					"license": {
-						"id": "MIT",
-						"acknowledgement": "declared"
+						"id": "MIT"
 					}
 				}
 			],
