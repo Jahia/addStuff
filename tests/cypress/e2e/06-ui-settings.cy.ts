@@ -63,11 +63,10 @@ describe('AddStuff — Site settings UI', () => {
 
             cy.contains('button', 'Cancel').click()
 
-            // Editor must show the last saved value
-            cy.window().then(win => {
-                const containers = win.document.querySelectorAll('.addstuff-cm-field')
-                const view = (containers[0] as any)._cmView
-                const value = view.state.doc.toString()
+            // Editor must show the last saved value. Cancel reloads it with an asynchronous
+            // GraphQL query, so retry the assertion until the reload has reached the editor.
+            cy.get('.addstuff-cm-field').first().should($field => {
+                const value = ($field[0] as any)._cmView.state.doc.toString()
                 expect(value).to.contain('addstuff-cancel-original')
             })
         })

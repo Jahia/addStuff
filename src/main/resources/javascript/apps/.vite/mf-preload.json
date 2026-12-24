@@ -1,0 +1,17 @@
+{
+  "hostInit": [
+    "assets/hostInit-DOMX5IlG.js",
+    "assets/init-C2aioGfl.js",
+    "index.js",
+    "assets/_virtual_mf-localSharedImportMap___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1-BctFcSY5.js",
+    "assets/helpers-B7P3Sjul.js",
+    "assets/vite-preload-helper-R788qrqa.js",
+    "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__-COSyNEIa.js",
+    "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js",
+    "assets/dist-D8JlIuQY.js",
+    "assets/utils-B3lnDXN-.js",
+    "assets/rolldown-runtime-P3Pd_6ND.js"
+  ],
+  "remoteEntries": [],
+  "remoteManifests": []
+}

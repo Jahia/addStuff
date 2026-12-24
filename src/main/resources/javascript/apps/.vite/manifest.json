@@ -1,0 +1,214 @@
+{
+  "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__-COSyNEIa.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__-COSyNEIa.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__",
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js"
+    ]
+  },
+  "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared",
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js",
+      "_vite-preload-helper-R788qrqa.js"
+    ],
+    "dynamicImports": [
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_jahia_mf_1_moonstone__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_state__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_view__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_commands__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_language__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_lang_mf_2_html__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_autocomplete__prebuild__.js"
+    ]
+  },
+  "_dist-B0wf8twO.js": {
+    "file": "assets/dist-B0wf8twO.js",
+    "name": "dist"
+  },
+  "_dist-D8JlIuQY.js": {
+    "file": "assets/dist-D8JlIuQY.js",
+    "name": "dist",
+    "imports": [
+      "_utils-B3lnDXN-.js"
+    ]
+  },
+  "_dist-UzzTQkBi.js": {
+    "file": "assets/dist-UzzTQkBi.js",
+    "name": "dist",
+    "imports": [
+      "_dist-B0wf8twO.js"
+    ]
+  },
+  "_helpers-B7P3Sjul.js": {
+    "file": "assets/helpers-B7P3Sjul.js",
+    "name": "helpers",
+    "imports": [
+      "_utils-B3lnDXN-.js"
+    ]
+  },
+  "_rolldown-runtime-P3Pd_6ND.js": {
+    "file": "assets/rolldown-runtime-P3Pd_6ND.js",
+    "name": "rolldown-runtime"
+  },
+  "_style-mod-DsiiAIyo.js": {
+    "file": "assets/style-mod-DsiiAIyo.js",
+    "name": "style-mod"
+  },
+  "_utils-B3lnDXN-.js": {
+    "file": "assets/utils-B3lnDXN-.js",
+    "name": "utils"
+  },
+  "_vite-preload-helper-R788qrqa.js": {
+    "file": "assets/vite-preload-helper-R788qrqa.js",
+    "name": "vite-preload-helper"
+  },
+  "src/javascript/init.js": {
+    "file": "assets/init-C2aioGfl.js",
+    "name": "init",
+    "src": "src/javascript/init.js",
+    "isEntry": true,
+    "imports": [
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__-COSyNEIa.js",
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js"
+    ]
+  },
+  "virtual:mf-REMOTE_ENTRY_ID:__mfe_internal___jahia_addstuff__index_js": {
+    "file": "index.js",
+    "name": "remoteEntry",
+    "src": "virtual:mf-REMOTE_ENTRY_ID:__mfe_internal___jahia_addstuff__index_js",
+    "imports": [
+      "_dist-D8JlIuQY.js",
+      "_helpers-B7P3Sjul.js",
+      "_vite-preload-helper-R788qrqa.js"
+    ],
+    "dynamicImports": [
+      "src/javascript/init.js",
+      "virtual:mf-localSharedImportMap:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1"
+    ]
+  },
+  "virtual:mf-localSharedImportMap:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1": {
+    "file": "assets/_virtual_mf-localSharedImportMap___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1-BctFcSY5.js",
+    "name": "_virtual_mf-localSharedImportMap___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1",
+    "src": "virtual:mf-localSharedImportMap:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1",
+    "isDynamicEntry": true,
+    "imports": [
+      "_dist-D8JlIuQY.js",
+      "_vite-preload-helper-R788qrqa.js"
+    ],
+    "dynamicImports": [
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_state__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_view__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_language__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_autocomplete__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_commands__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_lang_mf_2_html__prebuild__.js",
+      "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_jahia_mf_1_moonstone__prebuild__.js"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1__H_A_I__hostAutoInit__H_A_I__.js": {
+    "file": "assets/hostInit-DOMX5IlG.js",
+    "name": "hostInit",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1__H_A_I__hostAutoInit__H_A_I__.js",
+    "imports": [
+      "_helpers-B7P3Sjul.js",
+      "_vite-preload-helper-R788qrqa.js"
+    ],
+    "dynamicImports": [
+      "virtual:mf-REMOTE_ENTRY_ID:__mfe_internal___jahia_addstuff__index_js",
+      "virtual:mf-localSharedImportMap:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1__P_S__pendingShares__P_S__.js": {
+    "file": "assets/pendingShares-CKtZo2ji.js",
+    "name": "pendingShares",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1__P_S__pendingShares__P_S__.js",
+    "imports": [
+      "_vite-preload-helper-R788qrqa.js"
+    ],
+    "dynamicImports": [
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js",
+      "virtual:mf-localSharedImportMap:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__1"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_autocomplete__prebuild__.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_autocomplete__prebuild__-DHLY-vaV.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_autocomplete__prebuild__",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_autocomplete__prebuild__.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js",
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_commands__prebuild__.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_commands__prebuild__-Dv2d0u1V.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_commands__prebuild__",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_commands__prebuild__.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js",
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js",
+      "_dist-B0wf8twO.js"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_lang_mf_2_html__prebuild__.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_lang_mf_2_html__prebuild__-DsdUFggS.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_lang_mf_2_html__prebuild__",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_lang_mf_2_html__prebuild__.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js",
+      "_dist-B0wf8twO.js",
+      "_dist-UzzTQkBi.js",
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_language__prebuild__.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_language__prebuild__-B2kaK9yI.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_language__prebuild__",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_language__prebuild__.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js",
+      "_dist-B0wf8twO.js",
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js",
+      "_dist-UzzTQkBi.js",
+      "_style-mod-DsiiAIyo.js"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_state__prebuild__.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_state__prebuild__--X_JMm3X.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_state__prebuild__",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_state__prebuild__.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_view__prebuild__.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_view__prebuild__-BoS4pODj.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_view__prebuild__",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_codemirror_mf_1_view__prebuild__.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js",
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__shared-CUpAqWKg.js",
+      "_style-mod-DsiiAIyo.js"
+    ]
+  },
+  "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_jahia_mf_1_moonstone__prebuild__.js": {
+    "file": "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_jahia_mf_1_moonstone__prebuild__-DezRchUh.js",
+    "name": "_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_jahia_mf_1_moonstone__prebuild__",
+    "src": "virtual:mf:__mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_jahia_mf_1_moonstone__prebuild__.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-P3Pd_6ND.js",
+      "__virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__loadShare__react_mf_1_jsx_mf_2_runtime__loadShare__-COSyNEIa.js"
+    ],
+    "css": [
+      "assets/_virtual_mf___mfe_internal___mf_0_jahia_mf_1_addstuff__mf_owner__251833800146085__prebuild___mf_0_jahia_mf_1_moonstone__prebuild__-CxFqrAxW.css"
+    ]
+  }
+}
