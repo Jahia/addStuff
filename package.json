@@ -27,11 +27,11 @@
   },
   "dependencies": {
     "@codemirror/autocomplete": "^6.20.3",
-    "@codemirror/commands": "^6.11.0",
+    "@codemirror/commands": "^6.11.2",
     "@codemirror/lang-html": "^6.4.12",
     "@codemirror/language": "^6.13.1",
     "@codemirror/state": "^6.0.0",
-    "@codemirror/view": "^6.43.15",
+    "@codemirror/view": "^6.44.3",
     "@jahia/moonstone": "^2.20.3"
   },
   "devDependencies": {
@@ -41,7 +41,7 @@
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "react-i18next": "15.7.4",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.6",
     "rollup-plugin-sbom": "^5.0.4",
     "sync-pom-version-to-package": "^1.6.1",
     "vite": "^8.4.5"
