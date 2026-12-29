@@ -15,6 +15,7 @@ describe('AddStuff — Site settings UI', () => {
         it('shows Save and Cancel buttons', () => {
             cy.login()
             cy.visit(adminSettingsUrl())
+            cy.contains('h1', 'Add Stuff').should('be.visible')
             cy.contains('button', 'Save').should('be.visible')
             cy.contains('button', 'Cancel').should('be.visible')
         })

@@ -1,6 +1,6 @@
 import React, {useState, useEffect, useCallback, useRef} from 'react';
 import {useTranslation} from 'react-i18next';
-import {Button, Loader, Typography} from '@jahia/moonstone';
+import {Button, Header, LayoutContent, Loader, Paper, Typography} from '@jahia/moonstone';
 import {CodeMirrorField} from './CodeMirrorField';
 
 const GQL_QUERY = `
@@ -84,7 +84,7 @@ function parseQueryResult(data) {
 const SECTION_STYLE = {
     border: '1px solid var(--color-gray_light05, #e0e0e0)',
     borderRadius: '4px',
-    marginBottom: '24px',
+    marginTop: '24px',
     overflow: 'hidden'
 };
 
@@ -121,6 +121,37 @@ const HELP_TEXT_STYLE = {
     color: '#767676',
     display: 'block',
     marginBottom: '6px'
+};
+
+// The wrapper of LayoutContent wraps its flex column, so the content takes the width of the page.
+const LAYOUT_STYLE = {
+    flexWrap: 'nowrap',
+    width: '100%'
+};
+
+// The white card that holds the content of the page, on the grey background of the administration.
+const CARD_STYLE = {
+    boxSizing: 'border-box',
+    width: '100%'
+};
+
+const ALERT_STYLE = {
+    success: {
+        margin: 'var(--moon-spacing-medium) var(--moon-spacing-large) 0',
+        padding: '10px 14px',
+        border: '1px solid #388e3c',
+        borderRadius: '4px',
+        background: '#e8f5e9',
+        color: '#1b5e20'
+    },
+    error: {
+        margin: 'var(--moon-spacing-medium) var(--moon-spacing-large) 0',
+        padding: '10px 14px',
+        border: '1px solid #b71c1c',
+        borderRadius: '4px',
+        background: '#fdecea',
+        color: '#8a1a1f'
+    }
 };
 
 export function AddStuffSettings({siteKey}) {
@@ -201,142 +232,157 @@ export function AddStuffSettings({siteKey}) {
 
     if (installed === null) {
         return (
-            <div
-                role="status"
-                aria-label={t('addstuff.siteSettings.loading')}
-                style={{display: 'flex', justifyContent: 'center', padding: '48px'}}
-            >
-                <Loader size="big"/>
-            </div>
+            <LayoutContent hasPadding style={LAYOUT_STYLE} header={<Header title={t('addstuff.siteSettings.title')}/>}>
+                <div
+                    role="status"
+                    aria-label={t('addstuff.siteSettings.loading')}
+                    style={{display: 'flex', justifyContent: 'center', padding: '48px'}}
+                >
+                    <Loader size="big"/>
+                </div>
+            </LayoutContent>
         );
     }
 
     if (!installed) {
         return (
-            <div style={{padding: '24px'}}>
-                <Typography variant="body">{t('addstuff.siteSettings.notInstalled')}</Typography>
-            </div>
+            <LayoutContent hasPadding style={LAYOUT_STYLE} header={<Header title={t('addstuff.siteSettings.title')}/>}>
+                <Paper style={CARD_STYLE}>
+                    <Typography variant="body">{t('addstuff.siteSettings.notInstalled')}</Typography>
+                </Paper>
+            </LayoutContent>
         );
     }
 
     return (
-        <div style={{padding: '24px', maxWidth: '1400px'}}>
-            <Typography variant="heading" weight="bold" component="h2" style={{marginBottom: '8px'}}>
-                {t('addstuff.siteSettings.title')}
-            </Typography>
-            <Typography variant="body" style={{color: 'var(--color-gray_dark05, #666)', marginBottom: '24px', display: 'block'}}>
-                {t('addstuff.siteSettings.description')}
-            </Typography>
+        <LayoutContent
+            hasPadding
+            style={LAYOUT_STYLE}
+            header={
+                <>
+                    <Header
+                        title={t('addstuff.siteSettings.title')}
+                        mainActions={
+                            // TabIndex={-1} so focus() works after save/cancel
+                            <div ref={actionBarRef} tabIndex={-1} style={{display: 'flex', alignItems: 'center', gap: 'var(--moon-spacing-small)'}}>
+                                <Button
+                                    size="big"
+                                    variant="ghost"
+                                    label={t('label.cancel')}
+                                    isDisabled={saving}
+                                    onClick={handleCancel}
+                                />
+                                <Button
+                                    size="big"
+                                    label={t('label.save')}
+                                    isLoading={saving}
+                                    onClick={handleSave}
+                                />
+                            </div>
+                        }
+                    />
+                    {/* Always rendered so screen readers register the live region on page load. It sits between the
+                        header and the scrolling content, so the outcome of a save stays visible. */}
+                    <div role="status" aria-live="polite" aria-atomic="true">
+                        {saveStatus === 'success' && (
+                            <Typography variant="body" style={ALERT_STYLE.success}>
+                                {t('addstuff.siteSettings.saved')}
+                            </Typography>
+                        )}
+                        {saveStatus === 'error' && (
+                            <Typography variant="body" style={ALERT_STYLE.error}>
+                                {t('addstuff.siteSettings.saveError', 'Save failed — please try again.')}
+                            </Typography>
+                        )}
+                    </div>
+                </>
+            }
+        >
+            <Paper style={CARD_STYLE}>
+                <Typography variant="body">{t('addstuff.siteSettings.description')}</Typography>
 
-            {/* <head> group — role="group" + aria-labelledby satisfies WCAG 1.3.1 (ARIA17 technique) */}
-            <div role="group" aria-labelledby="addstuff-head-section" style={SECTION_STYLE}>
-                <div style={SECTION_HEADER_STYLE.head}>
-                    <Typography id="addstuff-head-section" variant="subheading" weight="bold" style={{fontFamily: 'monospace', color: '#2c5282'}}>
-                        {'<head>'}
-                    </Typography>
-                </div>
-                <div style={FIELDS_GRID_STYLE}>
-                    <div>
-                        <label id="addstuff-headTop-label" style={FIELD_LABEL_STYLE}>
-                            {t('jmix_addStuff.addStuffHeadTop')}
-                        </label>
-                        <Typography id="addstuff-headTop-help" variant="caption" style={HELP_TEXT_STYLE}>
-                            {t('addstuff.siteSettings.headTop.help')}
+                {/* <head> group — role="group" + aria-labelledby satisfies WCAG 1.3.1 (ARIA17 technique) */}
+                <div role="group" aria-labelledby="addstuff-head-section" style={SECTION_STYLE}>
+                    <div style={SECTION_HEADER_STYLE.head}>
+                        <Typography id="addstuff-head-section" variant="subheading" weight="bold" style={{fontFamily: 'monospace', color: '#2c5282'}}>
+                            {'<head>'}
                         </Typography>
-                        <CodeMirrorField
-                            id="addstuff-headTop"
-                            aria-labelledby="addstuff-headTop-label"
-                            aria-describedby="addstuff-headTop-help"
-                            value={values.addStuffHeadTop}
-                            onChange={v => setValues(prev => ({...prev, addStuffHeadTop: v}))}
-                        />
                     </div>
-                    <div>
-                        <label id="addstuff-head-label" style={FIELD_LABEL_STYLE}>
-                            {t('jmix_addStuff.addStuffHead')}
-                        </label>
-                        <Typography id="addstuff-head-help" variant="caption" style={HELP_TEXT_STYLE}>
-                            {t('addstuff.siteSettings.head.help')}
-                        </Typography>
-                        <CodeMirrorField
-                            id="addstuff-head"
-                            aria-labelledby="addstuff-head-label"
-                            aria-describedby="addstuff-head-help"
-                            value={values.addStuffHead}
-                            onChange={v => setValues(prev => ({...prev, addStuffHead: v}))}
-                        />
+                    <div style={FIELDS_GRID_STYLE}>
+                        <div>
+                            <label id="addstuff-headTop-label" style={FIELD_LABEL_STYLE}>
+                                {t('jmix_addStuff.addStuffHeadTop')}
+                            </label>
+                            <Typography id="addstuff-headTop-help" variant="caption" style={HELP_TEXT_STYLE}>
+                                {t('addstuff.siteSettings.headTop.help')}
+                            </Typography>
+                            <CodeMirrorField
+                                id="addstuff-headTop"
+                                aria-labelledby="addstuff-headTop-label"
+                                aria-describedby="addstuff-headTop-help"
+                                value={values.addStuffHeadTop}
+                                onChange={v => setValues(prev => ({...prev, addStuffHeadTop: v}))}
+                            />
+                        </div>
+                        <div>
+                            <label id="addstuff-head-label" style={FIELD_LABEL_STYLE}>
+                                {t('jmix_addStuff.addStuffHead')}
+                            </label>
+                            <Typography id="addstuff-head-help" variant="caption" style={HELP_TEXT_STYLE}>
+                                {t('addstuff.siteSettings.head.help')}
+                            </Typography>
+                            <CodeMirrorField
+                                id="addstuff-head"
+                                aria-labelledby="addstuff-head-label"
+                                aria-describedby="addstuff-head-help"
+                                value={values.addStuffHead}
+                                onChange={v => setValues(prev => ({...prev, addStuffHead: v}))}
+                            />
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            {/* <body> group */}
-            <div role="group" aria-labelledby="addstuff-body-section" style={SECTION_STYLE}>
-                <div style={SECTION_HEADER_STYLE.body}>
-                    <Typography id="addstuff-body-section" variant="subheading" weight="bold" style={{fontFamily: 'monospace', color: '#276534'}}>
-                        {'<body>'}
-                    </Typography>
-                </div>
-                <div style={FIELDS_GRID_STYLE}>
-                    <div>
-                        <label id="addstuff-bodyTop-label" style={FIELD_LABEL_STYLE}>
-                            {t('jmix_addStuff.addStuffBodyTop')}
-                        </label>
-                        <Typography id="addstuff-bodyTop-help" variant="caption" style={HELP_TEXT_STYLE}>
-                            {t('addstuff.siteSettings.bodyTop.help')}
+                {/* <body> group */}
+                <div role="group" aria-labelledby="addstuff-body-section" style={SECTION_STYLE}>
+                    <div style={SECTION_HEADER_STYLE.body}>
+                        <Typography id="addstuff-body-section" variant="subheading" weight="bold" style={{fontFamily: 'monospace', color: '#276534'}}>
+                            {'<body>'}
                         </Typography>
-                        <CodeMirrorField
-                            id="addstuff-bodyTop"
-                            aria-labelledby="addstuff-bodyTop-label"
-                            aria-describedby="addstuff-bodyTop-help"
-                            value={values.addStuffBodyTop}
-                            onChange={v => setValues(prev => ({...prev, addStuffBodyTop: v}))}
-                        />
                     </div>
-                    <div>
-                        <label id="addstuff-body-label" style={FIELD_LABEL_STYLE}>
-                            {t('jmix_addStuff.addStuffBody')}
-                        </label>
-                        <Typography id="addstuff-body-help" variant="caption" style={HELP_TEXT_STYLE}>
-                            {t('addstuff.siteSettings.body.help')}
-                        </Typography>
-                        <CodeMirrorField
-                            id="addstuff-body"
-                            aria-labelledby="addstuff-body-label"
-                            aria-describedby="addstuff-body-help"
-                            value={values.addStuffBody}
-                            onChange={v => setValues(prev => ({...prev, addStuffBody: v}))}
-                        />
+                    <div style={FIELDS_GRID_STYLE}>
+                        <div>
+                            <label id="addstuff-bodyTop-label" style={FIELD_LABEL_STYLE}>
+                                {t('jmix_addStuff.addStuffBodyTop')}
+                            </label>
+                            <Typography id="addstuff-bodyTop-help" variant="caption" style={HELP_TEXT_STYLE}>
+                                {t('addstuff.siteSettings.bodyTop.help')}
+                            </Typography>
+                            <CodeMirrorField
+                                id="addstuff-bodyTop"
+                                aria-labelledby="addstuff-bodyTop-label"
+                                aria-describedby="addstuff-bodyTop-help"
+                                value={values.addStuffBodyTop}
+                                onChange={v => setValues(prev => ({...prev, addStuffBodyTop: v}))}
+                            />
+                        </div>
+                        <div>
+                            <label id="addstuff-body-label" style={FIELD_LABEL_STYLE}>
+                                {t('jmix_addStuff.addStuffBody')}
+                            </label>
+                            <Typography id="addstuff-body-help" variant="caption" style={HELP_TEXT_STYLE}>
+                                {t('addstuff.siteSettings.body.help')}
+                            </Typography>
+                            <CodeMirrorField
+                                id="addstuff-body"
+                                aria-labelledby="addstuff-body-label"
+                                aria-describedby="addstuff-body-help"
+                                value={values.addStuffBody}
+                                onChange={v => setValues(prev => ({...prev, addStuffBody: v}))}
+                            />
+                        </div>
                     </div>
                 </div>
-            </div>
-
-            {/* Actions — tabIndex={-1} so focus() works after save/cancel */}
-            <div ref={actionBarRef} tabIndex={-1} style={{display: 'flex', alignItems: 'center', gap: '8px'}}>
-                <Button
-                    variant="primary"
-                    label={t('label.save')}
-                    isLoading={saving}
-                    onClick={handleSave}
-                />
-                <Button
-                    label={t('label.cancel')}
-                    isDisabled={saving}
-                    onClick={handleCancel}
-                />
-                {/* Always rendered so screen readers register the live region on page load */}
-                <div role="status" aria-live="polite" aria-atomic="true" style={{minHeight: '1.5em'}}>
-                    {saveStatus === 'success' && (
-                        <Typography variant="body" style={{color: 'var(--color-utility_positive, #27ae60)'}}>
-                            {t('addstuff.siteSettings.saved')}
-                        </Typography>
-                    )}
-                    {saveStatus === 'error' && (
-                        <Typography variant="body" style={{color: 'var(--color-utility_danger, #c0392b)'}}>
-                            {t('addstuff.siteSettings.saveError', 'Save failed — please try again.')}
-                        </Typography>
-                    )}
-                </div>
-            </div>
-        </div>
+            </Paper>
+        </LayoutContent>
     );
 }
